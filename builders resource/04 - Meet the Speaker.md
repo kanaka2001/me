@@ -35,18 +35,6 @@ He currently helps students **learn, build, collaborate, and grow together** in 
 
 ---
 
-## 🎯 Areas of Interest
-
-| Domain | Focus |
-|---|---|
-| ☁️ **Cloud Computing** | AWS services, architecture, and best practices |
-| 🤖 **Artificial Intelligence** | ML pipelines, Generative AI, Amazon Bedrock |
-| ⚙️ **DevOps** | CI/CD, Infrastructure as Code, automation |
-| 🔧 **Backend Technologies** | APIs, server-side development, cloud-native apps |
-| 🏛️ **Community Building** | Student tech communities, events, workshops |
-
----
-
 ## 🤝 Connect with Madhu
 
 Feel free to reach out — whether you have questions from the workshop, want to collaborate, or just want to stay connected in the tech community.
@@ -56,6 +44,18 @@ Feel free to reach out — whether you have questions from the workshop, want to
 | 💼 **LinkedIn** | @madhu077 | <a href="https://linkedin.com/in/madhu077" target="_blank">linkedin.com/in/madhu077</a> |
 | 📸 **Instagram** | @madhu_kanaka_77 | <a href="https://instagram.com/madhu_kanaka_77" target="_blank">instagram.com/madhu_kanaka_77</a> |
 | 🐦 **X (Twitter)** | @Madhutk2005 | <a href="https://x.com/Madhutk2005" target="_blank">x.com/Madhutk2005</a> |
+
+---
+
+## 🎯 Areas of Interest
+
+| Domain | Focus |
+|---|---|
+| ☁️ **Cloud Computing** | AWS services, architecture, and best practices |
+| 🤖 **Artificial Intelligence** | ML pipelines, Generative AI, Amazon Bedrock |
+| ⚙️ **DevOps** | CI/CD, Infrastructure as Code, automation |
+| 🔧 **Backend Technologies** | APIs, server-side development, cloud-native apps |
+| 🏛️ **Community Building** | Student tech communities, events, workshops |
 
 ---
 
