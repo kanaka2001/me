@@ -51,12 +51,6 @@ He currently helps students **learn, build, collaborate, and grow together** in 
 
 Feel free to reach out — whether you have questions from the workshop, want to collaborate, or just want to stay connected in the tech community.
 
-<div align="center">
-
-<img src="../images/Speaker Social.png" alt="Madhu T K — Social Handles" width="250" />
-
-</div>
-
 | Platform | Handle | Link |
 |---|---|---|
 | 💼 **LinkedIn** | @madhu077 | <a href="https://linkedin.com/in/madhu077" target="_blank">linkedin.com/in/madhu077</a> |
