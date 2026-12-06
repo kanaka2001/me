@@ -12,7 +12,7 @@
 
 <div align="center">
 
-<img src="../images/Speaker Image.jpeg" alt="Madhu T K — Student Builder Group Leader" width="220" />
+<img src="../images/Speaker Image.JPG" alt="Madhu T K — Student Builder Group Leader" width="220" />
 
 ## Madhu T K
 
